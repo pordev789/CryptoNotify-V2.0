@@ -44,13 +44,7 @@ pip install requests python-dotenv urllib3
 
 ### 3. Configure environment variables
 
-Copy the example file and fill in your API keys:
-
-```bash
-cp .env.example .env
-```
-
-Edit `.env` with your credentials:
+Create a `.env` file in the project root with your API keys:
 
 ```env
 # CoinMarketCap API
@@ -84,8 +78,8 @@ listcrypto = [
 CryptoNotify-V2.0/
 ├── CoinMarketCap_Price_Alert.py   # Main script
 ├── .env                           # API keys (not tracked by git)
-├── .env.example                   # Environment variable template
 ├── .gitignore                     # Git ignore rules
+├── requirements.txt               # Python dependencies
 └── README.md                      # This file
 ```
 
